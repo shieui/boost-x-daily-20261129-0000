@@ -1,6 +1,8 @@
 # boost-x-daily-20261129-0000
 
-[![make.fun](https://make.fun/badge/boost-x-daily-20261129-0000)](https://make.fun/bounty/boost-x-daily-20261129-0000?ref=6vamqe3w)
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/shieui/boost-x-daily-20261129-0000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/shieui/boost-x-daily-20261129-0000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
 
 Entry for make.fun's "Boost make.fun's newest posts on X" bounty. Up to four
 posts of our own on X, each quoting or directly replying to a different one of
